@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Naturé Living</title>
+
+    <link rel="shortcut icon" href="/browser.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="furniture.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+ 
+        <a class="navbar-brand fw-bold" href="#">
+            🌿 Naturé Living 🪑                
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>  
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#products" class="nav-link">Products</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#" class="nav-link" onclick="showCart(); return false;">
+                        🛒 Cart (<span id="count">0</span>)
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <button class="btn btn-warning ms-lg-2" onclick="showLogin()">
+                        Login
+                    </button>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- Hero Section -->
+<section class="hero text-center" id="home">
+
+    <h1>Create Your Dream Home</h1>
+
+    <p>Find Your Perfect Furniture</p>
+
+    <a href="#products" class="btn btn-warning btn-lg">
+        Discover More
+    </a>
+
+</section>
+
+
+<!-- Products Section -->
+<div class="container my-5" id="products">
+
+    <h2 class="text-center mb-4">
+        Beautiful Furniture Designs
+    </h2>
+
+    <input type="text"
+        id="search"
+        class="form-control mb-4"
+        placeholder="Search sofas, chairs, tables...">
+
+    <div class="row g-4" id="product-list"></div>
+
+</div>
+
+
+<!-- About Section -->
+<section id="about" class="bg-dark text-white text-center p-5">
+
+    <h2>Crafting Beautiful Spaces</h2>
+
+    <p>
+        Discover beautifully crafted furniture that makes your home special.
+    </p>
+
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact" class="container my-5">
+
+    <h2 class="text-center mb-4">Contact Us</h2>
+
+    <div class="col-md-6 mx-auto">
+
+        <input type="text" id="contactName"
+            class="form-control mb-3"
+            placeholder="Enter Your Name">
+
+        <input type="email" id="contactEmail"
+            class="form-control mb-3"
+            placeholder="Enter Your Email">
+
+        <textarea id="contactMessage"
+            class="form-control mb-3"
+            placeholder="Enter Message"></textarea>
+
+        <button class="btn btn-warning w-100"
+            onclick="sendMessage()">
+            Send Message
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content p-3">
+
+            <h3>Login</h3>
+
+            <input type="text" id="username"
+                class="form-control my-2"
+                placeholder="Enter Name">
+
+            <input type="email" id="email"
+                class="form-control my-2"
+                placeholder="Enter Email">
+
+            <button class="btn btn-warning"
+                onclick="login()">
+                Login
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Cart Modal -->
+<div class="modal fade" id="cartModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content p-3">
+
+            <h3>Shopping Cart 🛒</h3>
+
+            <div id="cart-items"></div>
+
+            <h5 class="mt-3">
+                Total: ₹<span id="total">0</span>
+            </h5>
+
+            <button class="btn btn-success mt-3"
+                onclick="orderNow()">
+                Place Order
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Footer -->
+<footer class="text-center p-3">
+
+    <p class="mb-0">
+        © 2026 Naturé Living | Bringing Comfort to Your Home
+    </p>
+
+</footer>
+
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript -->
+<script src="furniture.js"></script>
+
+</body>
+</html>
